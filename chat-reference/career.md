@@ -3,7 +3,7 @@
 Source: Resume provided by Fei, dated September 24, 2026. Current as of October 3, 2026. Treat dates and employment status here as authoritative over older material.
 
 ## Summary
-Software engineer in Ottawa with six years at Ericsson troubleshooting and expanding carrier networks for clients, now building web applications with Python, TypeScript, SQL databases, Docker, and AWS.
+Software engineer in the Greater Toronto Area (GTA) with six years at Ericsson troubleshooting and expanding carrier networks for clients, now building web applications with Python, TypeScript, SQL databases, Docker, and AWS.
 
 ## Experience
 ### Moguland Tech Solutions — Software Engineer

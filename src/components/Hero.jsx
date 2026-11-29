@@ -14,7 +14,7 @@ const Hero = () => {
       <div>
         <p className="label flex items-center gap-2">
           <span className="h-2 w-2 rounded-full bg-accent ring-4 ring-soft" />
-          Full stack developer · Ottawa
+          Full stack developer · GTA
         </p>
         <h1 className="mt-6 text-7xl font-extrabold leading-[0.9] sm:text-8xl lg:text-9xl">
           Fei <br />
