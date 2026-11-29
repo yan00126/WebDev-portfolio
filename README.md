@@ -374,3 +374,9 @@ Before merging to `main`:
 3. Netlify has `OPENAI_API_KEY` (a dedicated project key with a monthly budget limit) and `RATE_SALT`.
 4. `npm run smoke -- <deploy-preview-url> --chat` passes on the deploy preview.
 5. Click through the preview once: chat answers, a rate-limit message appears after 5 quick questions, and the page looks right on a phone.
+
+## SEO
+
+- Metadata, link preview tags and structured data are in `index.html`; `public/` holds `robots.txt`, `sitemap.xml` and the 1200x630 preview image `og.png`.
+- `npm run build` prerenders the page into `dist/index.html`, so crawlers that skip JavaScript still see the content.
+- If the domain or job title changes, update `index.html` and `public/` together (`tests/seo.test.jsx` checks them).

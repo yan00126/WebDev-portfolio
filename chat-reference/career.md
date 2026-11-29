@@ -3,11 +3,11 @@
 Source: Resume provided by Fei, dated September 24, 2026. Current as of October 3, 2026. Treat dates and employment status here as authoritative over older material.
 
 ## Summary
-Software engineer in Ottawa with six years at Ericsson troubleshooting and expanding carrier networks for clients, now building web applications with Python, TypeScript, SQL databases, Docker, and AWS.
+Software engineer in the Greater Toronto Area (GTA) with six years at Ericsson troubleshooting and expanding carrier networks for clients, now building web applications with Python, TypeScript, SQL databases, Docker, and AWS.
 
 ## Experience
 ### Moguland Tech Solutions — Software Engineer
-Ottawa, Ontario | March 2026–present
+Ottawa, Ontario (Fei now works remotely from the GTA) | March 2026–present
 - Redesigning the trilingual company website on WordPress with a custom theme, using Git and LocalWP to test changes before production.
 - Designed and developed a responsive restaurant client website with Next.js and Tailwind CSS.
 - Fei identifies the websites as https://mogulandtechsolutions.ca and https://yangtzeottawa.ca; see business-websites.md.

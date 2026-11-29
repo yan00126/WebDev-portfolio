@@ -26,7 +26,7 @@ describe("chat reference", () => {
 });
 
 describe("repository hygiene", () => {
-  const skip = new Set(["node_modules", "dist", ".git", "package-lock.json", "tests", ".netlify"]);
+  const skip = new Set(["node_modules", "dist", "dist-ssr", ".git", "package-lock.json", "tests", ".netlify"]);
   const files = walk(root, skip).filter((f) => !/\.(webp|png|jpg|ico|svg)$/i.test(f));
 
   it("contains no API keys or tokens", () => {
