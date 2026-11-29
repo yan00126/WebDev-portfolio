@@ -50,7 +50,12 @@ await check("home page loads with the right title", async () => {
   expectStatus(await fetch(`${base}${script}`), 200, "app bundle");
 });
 
-for (const path of ["/favicon.svg", "/favicon-32.png", "/apple-touch-icon.png"]) {
+await check("page content is in the HTML without JavaScript", async () => {
+  const html = await (await fetch(`${base}/`)).text();
+  if (!/<h1[\s>]/.test(html) || !html.includes("Selected work")) throw new Error("page is not prerendered");
+});
+
+for (const path of ["/favicon.svg", "/favicon-32.png", "/apple-touch-icon.png", "/robots.txt", "/sitemap.xml", "/og.png"]) {
   await check(`${path} is served`, async () => expectStatus(await fetch(`${base}${path}`), 200));
 }
 
