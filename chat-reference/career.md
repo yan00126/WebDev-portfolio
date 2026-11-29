@@ -7,7 +7,7 @@ Software engineer in the Greater Toronto Area (GTA) with six years at Ericsson t
 
 ## Experience
 ### Moguland Tech Solutions — Software Engineer
-Ottawa, Ontario | March 2026–present
+Ottawa, Ontario (Fei now works remotely from the GTA) | March 2026–present
 - Redesigning the trilingual company website on WordPress with a custom theme, using Git and LocalWP to test changes before production.
 - Designed and developed a responsive restaurant client website with Next.js and Tailwind CSS.
 - Fei identifies the websites as https://mogulandtechsolutions.ca and https://yangtzeottawa.ca; see business-websites.md.

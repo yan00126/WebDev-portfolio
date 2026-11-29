@@ -2,7 +2,7 @@ import React from "react";
 import { FaGithubSquare, FaLinkedin } from "react-icons/fa";
 
 const log = [
-  ["Code", "Software engineer at Moguland Tech Solutions, building business websites and web apps"],
+  ["Code", "Software engineer at Moguland Tech Solutions, working remotely on business websites and web apps"],
   ["Now", "Building with Next.js and exploring practical AI features"],
   ["Run", "Miles before the first commit"],
   ["Fight", "Muay Thai rounds that teach me to take feedback and keep going"],
